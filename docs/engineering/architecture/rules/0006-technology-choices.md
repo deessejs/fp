@@ -24,7 +24,7 @@ The defaults of the language, the framework, or the package manager are not assu
 
 A foundation library reaches users who do not share its assumptions. The choice of ESM-only, the choice of a specific validator, the choice of a Node.js version, the choice of CommonJS-or-not, all of these become contracts that downstream code must respect. A choice that was not deliberate becomes a constraint that no one can explain.
 
-The same logic applies inside the codebase: a function that silently relies on a Promise being resolved synchronously, a module that assumes Node.js 22 features, a config that depends on a specific build tool's behaviour. Each of these is an assumption made by an author who did not have to think about the alternative. When the alternative becomes relevant — when a Node version is dropped, when a build tool is replaced, when a user reports a bug — the assumption becomes a wall.
+The same logic applies inside the codebase: a function that silently relies on a Promise being resolved synchronously, a module that assumes Node.js 24 features, a config that depends on a specific build tool's behaviour. Each of these is an assumption made by an author who did not have to think about the alternative. When the alternative becomes relevant — when a Node version is dropped, when a build tool is replaced, when a user reports a bug — the assumption becomes a wall.
 
 ## The shape of a deliberate technology assumption
 
