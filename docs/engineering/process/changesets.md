@@ -243,7 +243,7 @@ Conventions in the wider Changesets ecosystem, which we follow:
 | `Fixed incorrect narrowing when match returns a Result on the err branch.`      | `Fix bug`    | The first is searchable and tells the user what was wrong; the second is noise.       |
 | `Renamed Maybe.fromNullable to maybe for consistency with Result constructors.` | `Update API` | The first tells the user which symbol moved; the second is a heading, not a sentence. |
 | `Deprecated errOr; it will be removed in 2.0. Use err instead.`                 | `Deprecate`  | The first tells the user what to do; the second is a label.                           |
-| `Bumped minimum Node version to 22.14 to match the engines field.`              | `Node bump`  | The first explains the impact; the second is shorthand for maintainers.               |
+| `Bumped minimum Node version to 24.0.0 to match the engines field.`              | `Node bump`  | The first explains the impact; the second is shorthand for maintainers.               |
 
 If a change needs more than a sentence to explain, multi-line Markdown is fine. Common
 patterns:

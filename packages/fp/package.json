@@ -50,7 +50,7 @@
   "author": "Nesalia Inc. <hello@nesalia.com>",
   "license": "MIT",
   "engines": {
-    "node": ">=22.14.0"
+    "node": ">=24.0.0"
   },
   "bugs": {
     "url": "https://github.com/deessejs/fp/issues",

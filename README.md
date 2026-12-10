@@ -60,7 +60,7 @@
 
 ### Prerequisites
 
-- Node.js **22.14.0+** (`engines.node` enforced)
+- Node.js **24.0.0+** (`engines.node` enforced)
 - pnpm **10+** for development (`corepack enable` if not installed)
 - TypeScript **6+** for consumers (the package emits `dist/*.d.ts`)
 
@@ -104,7 +104,7 @@ const processed = pipe('  hello  ', trim, uppercase);
 
 | Runtime    | Minimum version      |
 | ---------- | -------------------- |
-| Node.js    | 22.14.0              |
+| Node.js    | 24.0.0               |
 | pnpm       | 10 (for development) |
 | TypeScript | 6.0                  |
 
@@ -152,7 +152,7 @@ ESM-only. Consumers using a CJS resolver need to use dynamic `import()` or migra
 
 | Field            | Value          |
 | ---------------- | -------------- |
-| `engines.node`   | `>=22.14.0`    |
+| `engines.node`   | `>=24.0.0`      |
 | `packageManager` | `pnpm@10.30.3` |
 
 ## Project structure
